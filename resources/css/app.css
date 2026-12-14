@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+body { font-family: Inter, sans-serif; }
+.login-bg { background: linear-gradient(135deg, #172a52 0%, #0f8aa7 100%); }
+.mx-logo { width: 44px; height: 44px; display:flex; align-items:center; justify-content:center; border-radius:50%; background:#fff; color:#c91f32; border:3px solid #c91f32; font-size:12px; font-weight:900; box-shadow:0 2px 8px rgba(0,0,0,.16); }
+.portal-header { min-height:68px; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:10px 22px; background:linear-gradient(90deg,#182b50,#1d4e73); color:white; box-shadow:0 2px 8px rgba(15,23,42,.18); }
+.kpi-card { min-height:112px; border-radius:8px; background:white; border:1px solid #dfe7ef; border-left:5px solid; padding:18px 20px; box-shadow:0 2px 5px rgba(15,23,42,.05); }
+.kpi-card p { margin:0 0 8px; font-size:11px; font-weight:800; letter-spacing:.02em; color:#64748b; }
+.kpi-card strong { font-size:26px; }
+.kpi-card span { font-size:12px; margin-left:3px; }
+.kpi-card small { display:block; margin-top:8px; font-size:12px; color:#94a3b8; }
+.kpi-green { border-left-color:#20b08b; color:#149d79; }
+.kpi-red { border-left-color:#ef5b73; color:#ef5b73; }
+.kpi-teal { border-left-color:#14b8a6; color:#0f766e; }
+.panel { overflow:hidden; border:1px solid #dde5ef; border-radius:10px; background:white; box-shadow:0 3px 10px rgba(15,23,42,.07); }
+.panel-head { min-height:56px; display:flex; align-items:center; justify-content:space-between; gap:12px; border-bottom:1px solid #edf1f5; padding:12px 16px; color:#334155; }
+.empty-camera { min-height:220px; margin:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; border:1px dashed #cbd5e1; border-radius:10px; background:#f8fafc; text-align:center; color:#94a3b8; }
+.empty-camera p { max-width:620px; margin:12px 20px 0; font-size:12px; }
+.camera-icon { font-size:42px; line-height:1; }
+.inventory-head { min-height:64px; }
+.tabs { display:flex; align-items:center; gap:8px; font-size:12px; }
+.auto-refresh { margin-right:6px; color:#475569; white-space:nowrap; }
+.tab { border:1px solid #dbe3ec; border-radius:7px; background:white; color:#475569; padding:8px 12px; font-weight:700; }
+.tab.active { border-color:#1d4ed8; background:#1d4ed8; color:white; }
+.filter-input,.filter-date { height:42px; border:1px solid #d5dee9; border-radius:7px; padding:8px 12px; outline:none; background:white; }
+.filter-input:focus,.filter-date:focus { border-color:#3b82f6; box-shadow:0 0 0 3px #dbeafe; }
+.filter-date { min-width:170px; }
+.filter-button { height:42px; border-radius:7px; background:#1d4ed8; color:white; padding:0 16px; font-weight:700; }
+.reset-button { height:42px; border:1px solid #d5dee9; border-radius:7px; background:white; color:#475569; padding:0 14px; }
+.inventory-table { width:100%; border-collapse:separate; border-spacing:0; font-size:13px; }
+.inventory-table th { height:42px; border-bottom:1px solid #dfe7ef; color:#64748b; font-size:11px; text-align:left; padding:10px 12px; background:#fbfdff; white-space:nowrap; }
+.inventory-table td { border-bottom:1px solid #edf2f7; padding:12px; color:#475569; }
+.inventory-table td small { display:block; color:#94a3b8; }
+.empty-row { height:90px; text-align:center; color:#94a3b8 !important; }
+.sidebar-link { display:block; border-radius:7px; margin:3px 0; padding:11px 12px; color:#cbd5e1; font-size:13px; font-weight:600; }
+.sidebar-link:hover,.sidebar-link.active { background:#334155; color:white; }
+.page-title { margin-bottom:22px; font-size:24px; font-weight:800; color:#1e293b; }
+.admin-card { border:1px solid #e2e8f0; border-radius:10px; background:white; padding:20px; box-shadow:0 2px 8px rgba(15,23,42,.04); }
+.card-title { margin-bottom:16px; font-size:16px; font-weight:800; color:#334155; }
+.field { display:block; margin-bottom:14px; }
+.field span { display:block; margin-bottom:6px; font-size:12px; font-weight:700; color:#64748b; }
+.field input,.field select { width:100%; height:42px; border:1px solid #d5dee9; border-radius:7px; background:white; padding:8px 10px; outline:none; }
+.primary-button { border-radius:7px; background:#1d4ed8; color:white; padding:10px 16px; font-size:13px; font-weight:800; }
+@media (max-width: 900px) {
+    .portal-header { align-items:flex-start; }
+    .inventory-head { align-items:flex-start; flex-direction:column; }
+    .tabs { width:100%; overflow-x:auto; padding-bottom:4px; }
+}
